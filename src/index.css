@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/* ─── Base Styles ─── */
+:root {
+  --speed-primary: #38bdf8;
+  --speed-danger: #f43f5e;
+  --speed-success: #22c55e;
+  --speed-warning: #f59e0b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+/* ─── Smooth Theme Transitions ─── */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ─── Analog Speedometer Needle Animation ─── */
+.needle-transition {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── Fullscreen Mode ─── */
+.fullscreen-mode {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+}
+
+/* ─── Pulse Animation for GPS Signal ─── */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.gps-pulse {
+  animation: pulse-ring 1.5s ease-out infinite;
+}
+
+/* ─── Speed Warning Flash ─── */
+@keyframes speed-warning {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.speed-alert {
+  animation: speed-warning 0.8s ease-in-out infinite;
+}
+
+/* ─── Scrollbar styling for trip history ─── */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 2px;
+}

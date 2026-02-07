@@ -1,0 +1,17 @@
+{
+  "name": "GPS Speedometer",
+  "short_name": "Speedometer",
+  "description": "Real-time GPS speed tracking for cyclists, drivers, and everyday users",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
